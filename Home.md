@@ -20,13 +20,13 @@ Is getBible! for you?
 
 What are the limits of getBible?
 ---------------------
-* The getBible component can be extended to actualy include any Bible available in the public domain.
+* The getBible component can be extended to actually include any Bible available in the public domain.
 * You can place the Scriptures on your website and make use of the getBible API which means no extra load on your server.
 * Yet you can on the other hand install the versions/translations you would like and run the application locally, independently from the getBible API. This in affect will make your website a Bible API on its own, with the option to lock access to your API if needed.
 
 Is it easy to change the layout display?
 ---------------------
-* There are style changes you can make in the componet's global settings.
+* There are style changes you can make in the component's global settings.
 * The layout is controlled by templates that you can edit if you like.
 
 Updates are free!
@@ -36,7 +36,7 @@ Updates are free!
 Where can you get support and help?
 ---------------------
 * [Visit our Support Desk](http://getbible.net/support)
-* Report and issue [issue](https://github.com/getbible/Joomla-3/issues)
+* Report and [issue](https://github.com/getbible/Joomla-3/issues)
 * Make a [function request](https://github.com/getbible/Joomla-3/issues)
 
 Copyright:
