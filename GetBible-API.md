@@ -1,6 +1,3 @@
-GetBible API
-====================
-
 What is this?
 ---------------------
 * This is a Bible Component for Joomla! version 3.x
@@ -17,11 +14,6 @@ More [details here about Joomla](http://www.joomla.org/about-joomla.html)
 Is getBible! for you?
 ---------------------
 * If your running a Joomla 3 Website and would like your own Bible on your website with no branding then getBible is for you.
-
-Learn getBible!
----------------------
-* Read [Getting Started with getBible](https://github.com/getbible/joomla-3/wiki) to find out the basics
-* Using the API, read the [developers guide](https://github.com/getbible/Joomla-3/wiki/API)
 
 What are the limits of getBible?
 ---------------------
